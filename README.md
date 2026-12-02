@@ -117,6 +117,7 @@
 * [ccgraph](https://github.com/gaospecial/ccgraph): 在 R 环境下绘制 “圆环套圆环” 的 “图”
 * [cell2location](https://github.com/BayraktarLab/cell2location): Comprehensive mapping of tissue cell architecture via integrated single cell and spatial transcriptomics (cell2location model)
 * [cellbaseR](https://www.bioconductor.org/packages/release/bioc/html/cellbaseR.html): Querying annotation data from the high performance Cellbase web
+* [CellGemma Perturbation Studio - a Hugging Face Space by google](https://huggingface.co/spaces/google/cellgemma)
 * [cellGeometry](https://cran.r-project.org/web/packages/cellGeometry/index.html): Geometric Single Cell Deconvolution
 * [CellHit](https://cellhit.bioinfolab.sns.it/): 一键预测癌症患者药物反应，覆盖686+种细胞系、286+种化疗与靶向药物
 * [CellOracle](https://github.com/morris-lab/CellOracle): This is the alpha version of the CellOracle package
